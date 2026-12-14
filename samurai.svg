@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-label="Animated samurai at sunset">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c0b24"/>
+      <stop offset="0.35" stop-color="#5c1630"/>
+      <stop offset="0.65" stop-color="#c2412b"/>
+      <stop offset="0.85" stop-color="#f08a3c"/>
+      <stop offset="1" stop-color="#f6b54a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd98a" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#ff9a4a" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ff7a3a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="blade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="900" height="320" rx="14"/></clipPath>
+    <ellipse id="petal" rx="4.5" ry="2.2" fill="#ffc2cf"/>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- sky -->
+    <rect width="900" height="320" fill="url(#sky)"/>
+
+    <!-- stars -->
+    <g fill="#fff4e0">
+      <circle cx="60" cy="30" r="1"><animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite"/></circle>
+      <circle cx="180" cy="55" r="0.8"><animate attributeName="opacity" values="1;0.2;1" dur="4s" repeatCount="indefinite"/></circle>
+      <circle cx="300" cy="22" r="1.2"><animate attributeName="opacity" values="0.3;1;0.3" dur="5s" repeatCount="indefinite"/></circle>
+      <circle cx="480" cy="40" r="0.9"><animate attributeName="opacity" values="1;0.3;1" dur="3.5s" repeatCount="indefinite"/></circle>
+      <circle cx="790" cy="28" r="1.1"><animate attributeName="opacity" values="0.2;1;0.2" dur="4.5s" repeatCount="indefinite"/></circle>
+      <circle cx="860" cy="70" r="0.8"><animate attributeName="opacity" values="1;0.2;1" dur="2.8s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- sun -->
+    <circle cx="650" cy="200" r="150" fill="url(#glow)">
+      <animate attributeName="r" values="140;160;140" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="650" cy="200" r="72" fill="#ffe2a0" opacity="0.95"/>
+    <g stroke="#f6a24a" stroke-width="3" opacity="0.6">
+      <line x1="575" y1="190" x2="725" y2="190"/>
+      <line x1="580" y1="205" x2="720" y2="205"/>
+      <line x1="590" y1="220" x2="710" y2="220"/>
+    </g>
+
+    <!-- clouds -->
+    <g fill="#ffb27a" opacity="0.35">
+      <rect x="0" y="120" width="160" height="5" rx="2.5"/>
+      <rect x="40" y="132" width="110" height="4" rx="2"/>
+      <animateTransform attributeName="transform" type="translate" values="-200 0;950 0" dur="60s" repeatCount="indefinite"/>
+    </g>
+    <g fill="#ff9a6a" opacity="0.3">
+      <rect x="0" y="80" width="200" height="6" rx="3"/>
+      <rect x="60" y="93" width="120" height="4" rx="2"/>
+      <animateTransform attributeName="transform" type="translate" values="300 0;950 0;-250 0;300 0" keyTimes="0;0.4;0.4001;1" dur="80s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- birds -->
+    <g fill="none" stroke="#2a0d1c" stroke-width="1.6" stroke-linecap="round">
+      <path d="M0 0 Q5 -4 10 0 Q15 -4 20 0">
+        <animateMotion path="M-40 110 C200 70 500 130 960 60" dur="22s" repeatCount="indefinite"/>
+      </path>
+      <path d="M0 0 Q4 -3 8 0 Q12 -3 16 0">
+        <animateMotion path="M-80 125 C220 85 520 140 960 80" dur="22s" begin="0.6s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- far mountains -->
+    <path d="M0 232 L80 192 L150 216 L240 162 L330 206 L420 176 L520 212 L600 172 L700 204 L790 166 L900 202 L900 320 L0 320Z" fill="#7a2338" opacity="0.75"/>
+    <!-- mid mountains -->
+    <path d="M0 258 L120 226 L210 246 L320 214 L430 250 L540 228 L650 252 L760 222 L900 250 L900 320 L0 320Z" fill="#3d1024"/>
+    <!-- near ground / cliff -->
+    <path d="M0 296 Q200 284 400 290 Q520 274 590 264 L720 264 Q790 272 900 280 L900 320 L0 320Z" fill="#12060d"/>
+
+    <!-- grass -->
+    <g stroke="#12060d" stroke-width="2.2" stroke-linecap="round" fill="none">
+      <path d="M560 268 Q563 252 570 244"><animateTransform attributeName="transform" type="rotate" values="0 560 268;8 560 268;0 560 268" dur="2.2s" repeatCount="indefinite"/></path>
+      <path d="M575 266 Q577 254 584 248"><animateTransform attributeName="transform" type="rotate" values="0 575 266;10 575 266;0 575 266" dur="1.9s" repeatCount="indefinite"/></path>
+      <path d="M700 265 Q703 250 711 242"><animateTransform attributeName="transform" type="rotate" values="0 700 265;9 700 265;0 700 265" dur="2.4s" repeatCount="indefinite"/></path>
+      <path d="M714 266 Q716 255 722 249"><animateTransform attributeName="transform" type="rotate" values="0 714 266;7 714 266;0 714 266" dur="2s" repeatCount="indefinite"/></path>
+      <path d="M735 268 Q737 258 744 252"><animateTransform attributeName="transform" type="rotate" values="0 735 268;11 735 268;0 735 268" dur="1.7s" repeatCount="indefinite"/></path>
+    </g>
+
+    <!-- ===== original ronin (straw hat, indigo robe, crimson scarf) ===== -->
+    <g transform="translate(650 266)">
+      <ellipse cx="0" cy="0" rx="44" ry="4" fill="#000" opacity="0.45"/>
+
+      <!-- scarf flowing in the wind (behind body) -->
+      <path fill="#c62a2a">
+        <animate attributeName="d" dur="1.6s" repeatCount="indefinite"
+          values="M4 -93 C30 -98 52 -88 82 -97 L78 -86 C52 -79 30 -88 4 -85 Z;
+                  M4 -93 C30 -90 54 -103 84 -92 L80 -81 C54 -93 30 -82 4 -85 Z;
+                  M4 -93 C30 -98 52 -88 82 -97 L78 -86 C52 -79 30 -88 4 -85 Z"/>
+      </path>
+      <path fill="#9e1f22">
+        <animate attributeName="d" dur="1.3s" repeatCount="indefinite"
+          values="M6 -88 C26 -86 40 -76 62 -80 L58 -72 C40 -70 24 -78 6 -82 Z;
+                  M6 -88 C26 -80 42 -88 64 -76 L60 -68 C42 -80 24 -72 6 -82 Z;
+                  M6 -88 C26 -86 40 -76 62 -80 L58 -72 C40 -70 24 -78 6 -82 Z"/>
+      </path>
+
+      <!-- robe tail fluttering -->
+      <path fill="#1f2340">
+        <animate attributeName="d" dur="1.4s" repeatCount="indefinite"
+          values="M14 -52 Q30 -42 38 -18 L22 -20 Z;
+                  M14 -52 Q34 -46 44 -24 L23 -20 Z;
+                  M14 -52 Q30 -42 38 -18 L22 -20 Z"/>
+      </path>
+
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -1.2;0 0" dur="3.2s" repeatCount="indefinite"/>
+        <!-- hakama -->
+        <path d="M-22 0 L-15 -50 L15 -50 L25 0 L7 0 L0 -30 L-7 0 Z" fill="#171a30"/>
+        <!-- torso -->
+        <path d="M-16 -50 L-19 -88 Q0 -97 19 -88 L16 -50 Z" fill="#262b4c"/>
+        <path d="M-6 -90 L0 -70 L6 -90" fill="none" stroke="#3b4170" stroke-width="2"/>
+        <!-- obi sash -->
+        <rect x="-17.5" y="-58" width="35" height="7" fill="#c62a2a"/>
+        <!-- katana: scabbard + hilt -->
+        <line x1="-14" y1="-56" x2="44" y2="-40" stroke="#0b0a12" stroke-width="5" stroke-linecap="round"/>
+        <line x1="-36" y1="-62" x2="-17" y2="-57" stroke="#d8b24a" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="-16" cy="-57" r="3.2" fill="#8a6a20"/>
+        <!-- glint on hilt -->
+        <circle cx="-30" cy="-61" r="1.6" fill="#fff">
+          <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.8;0.83;0.86;1" dur="8s" repeatCount="indefinite"/>
+        </circle>
+        <!-- arm with hand on hilt -->
+        <path d="M-13 -84 Q-24 -74 -27 -61" fill="none" stroke="#262b4c" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="-27" cy="-60" r="3.6" fill="#d39a74"/>
+        <!-- head -->
+        <circle cx="0" cy="-99" r="8.5" fill="#d39a74"/>
+        <!-- straw kasa hat -->
+        <path d="M-40 -104 Q0 -136 40 -104 Q0 -97 -40 -104 Z" fill="#c9a45c"/>
+        <path d="M-28 -108 Q0 -128 28 -108 M-16 -114 Q0 -126 16 -114" fill="none" stroke="#a8843e" stroke-width="1.2"/>
+        <path d="M-40 -104 Q0 -97 40 -104" fill="none" stroke="#7d5f28" stroke-width="1.5"/>
+      </g>
+    </g>
+
+    <!-- sword slash -->
+    <path d="M470 150 Q650 230 860 190" fill="none" stroke="url(#blade)" stroke-width="3.5" stroke-linecap="round"
+          stroke-dasharray="420" stroke-dashoffset="420" opacity="0">
+      <animate attributeName="stroke-dashoffset" values="420;420;0;0;420" keyTimes="0;0.86;0.885;0.99;1" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.86;0.875;0.94;1" dur="8s" repeatCount="indefinite"/>
+    </path>
+    <rect width="900" height="320" fill="#fff" opacity="0">
+      <animate attributeName="opacity" values="0;0;0.18;0;0" keyTimes="0;0.87;0.88;0.92;1" dur="8s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- falling sakura petals -->
+    <g>
+      <use href="#petal"><animateMotion path="M-20 30 C200 90 420 20 920 140" dur="11s" repeatCount="indefinite" rotate="auto"/></use>
+      <use href="#petal"><animateMotion path="M100 -10 C260 80 520 60 920 210" dur="13s" begin="2s" repeatCount="indefinite" rotate="auto"/></use>
+      <use href="#petal"><animateMotion path="M-30 120 C180 160 460 90 920 250" dur="10s" begin="4s" repeatCount="indefinite" rotate="auto"/></use>
+      <use href="#petal"><animateMotion path="M250 -10 C380 70 600 40 920 120" dur="12s" begin="1s" repeatCount="indefinite" rotate="auto"/></use>
+      <use href="#petal"><animateMotion path="M-20 200 C220 230 520 160 920 290" dur="14s" begin="6s" repeatCount="indefinite" rotate="auto"/></use>
+      <use href="#petal"><animateMotion path="M400 -10 C520 60 700 90 920 170" dur="9s" begin="3s" repeatCount="indefinite" rotate="auto"/></use>
+      <use href="#petal" opacity="0.7"><animateMotion path="M-20 70 C240 40 480 140 920 60" dur="15s" begin="5s" repeatCount="indefinite" rotate="auto"/></use>
+      <use href="#petal" opacity="0.7"><animateMotion path="M60 -10 C300 120 500 30 920 230" dur="16s" begin="7s" repeatCount="indefinite" rotate="auto"/></use>
+    </g>
+
+    <!-- title -->
+    <g font-family="Georgia, 'Times New Roman', serif">
+      <text x="60" y="140" font-size="46" letter-spacing="8" fill="#fff1e0">OKAN OLGUN
+        <animate attributeName="opacity" values="0.85;1;0.85" dur="4s" repeatCount="indefinite"/>
+      </text>
+      <rect x="62" y="156" width="330" height="2" fill="#ffd27a">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="4s" repeatCount="indefinite"/>
+      </rect>
+      <text x="62" y="186" font-size="16" letter-spacing="5" fill="#ffd9b0" opacity="0.9">CODE · CRAFT · DISCIPLINE</text>
+    </g>
+    <!-- hanko stamp -->
+    <g transform="translate(462 100)">
+      <rect width="40" height="40" rx="4" fill="#b3202a" transform="rotate(-6 20 20)"/>
+      <text x="20" y="29" font-size="26" text-anchor="middle" fill="#fff1e0" font-family="'Noto Serif CJK JP','Yu Mincho','MS Mincho',serif" transform="rotate(-6 20 20)">侍</text>
+    </g>
+  </g>
+</svg>
