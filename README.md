@@ -1,3 +1,3 @@
-<p align="center">
-  <img src="./ronin.gif" alt="Dark ronin slicing the screen in two" width="100%"/>
+﻿<p align="center">
+  <img src="./samurai.svg" alt="Dark samurai slicing the screen in two" width="100%"/>
 </p>
